@@ -1,4 +1,4 @@
-<p align="center"><a href="https://jkelleman.github.io/alexa-prototype/"><img src="assets/banner.png" alt="First Words: a voice-first onboarding conversation for Alexa, with a smart-display screen asking: Did you say news?" width="100%"></a></p>
+<p align="center"><a href="https://jkelleman.github.io/alexa-prototype/"><img src="assets/card.gif" alt="First Words: voice onboarding for Alexa. Gets a new user to a first task by voice, one question at a time. Animation: Alexa hears “neus,” asks “news?” and then acts, shown as a check mark." width="100%"></a></p>
 
 <p align="center">
   <a href="https://github.com/jkelleman/alexa-prototype/actions/workflows/ci.yml"><img src="https://github.com/jkelleman/alexa-prototype/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
