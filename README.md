@@ -2,10 +2,10 @@
 
 <p align="center">
   <a href="https://github.com/jkelleman/alexa-prototype/actions/workflows/ci.yml"><img src="https://github.com/jkelleman/alexa-prototype/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-  <a href="https://jkelleman.github.io/alexa-prototype/"><img src="https://img.shields.io/badge/live%20demo-try%20it-00caff" alt="Live demo"></a>
-  <img src="https://img.shields.io/badge/status-prototype-orange" alt="Status: prototype">
-  <img src="https://img.shields.io/badge/Node.js-20-339933?logo=node.js&logoColor=white" alt="Node.js 20">
-  <img src="https://img.shields.io/badge/ASK%20SDK-v2-00caff" alt="ASK SDK v2">
+  <a href="https://jkelleman.github.io/alexa-prototype/"><img src="https://img.shields.io/badge/live%20demo-try%20it-2347e8" alt="Live demo"></a>
+  <img src="https://img.shields.io/badge/status-prototype-ffe066" alt="Status: prototype">
+  <img src="https://img.shields.io/badge/Node.js-20-2347e8?logo=node.js&logoColor=white" alt="Node.js 20">
+  <img src="https://img.shields.io/badge/ASK%20SDK-v2-ffe066" alt="ASK SDK v2">
   <img src="https://img.shields.io/badge/APL-2023.3%20(untested)-lightgrey" alt="APL 2023.3, untested">
 </p>
 
